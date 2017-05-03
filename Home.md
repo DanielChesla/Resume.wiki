@@ -1,0 +1,1 @@
+[Resume on Google Docs](https://docs.google.com/document/d/16jTUl0skOJjJylGxrKB9l3cRgXGahKBXurupQRSn28Y/edit?usp=sharing)
